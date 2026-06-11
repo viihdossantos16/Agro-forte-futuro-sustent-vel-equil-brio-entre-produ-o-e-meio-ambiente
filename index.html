@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Agrinho - Produção e Meio Ambiente</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Projeto Agrinho</h1>
+        <p>Sustentabilidade: O equilíbrio entre a produção no campo e a conservação do meio ambiente.</p>
+    </header>
+
+    <main>
+        
+        <section>
+            <h2 class="section-title">Pilares da Produção Sustentável</h2>
+            <div class="grid-cards">
+                <div class="card">
+                    <h3>Preservação da Água</h3>
+                    <p>O uso de técnicas como a irrigação gota a gota e a proteção de nascentes garante que a agricultura produza alimentos sem esgotar nossos recursos hídricos.</p>
+                </div>
+                <div class="card">
+                    <h3>Conservação do Solo</h3>
+                    <p>Práticas como o plantio direto, rotação de culturas e adubação orgânica evitam a erosão e mantêm a terra fértil para as próximas gerações.</p>
+                </div>
+                <div class="card">
+                    <h3>Biodiversidade</h3>
+                    <p>Respeitar as áreas de reserva legal e manter corredores ecológicos ajuda a proteger a fauna e a flora locais, controlando pragas de forma natural.</p>
+                </div>
+            </div>
+        </section>
+
+        <hr class="divisor">
+
+        <section>
+            <h2 class="section-title">Teste seus Conhecimentos</h2>
+            <div class="quiz-container">
+                <h3>Pergunta: Qual das seguintes práticas ajuda a proteger o solo contra a erosão na agricultura?</h3>
+                
+                <div class="quiz-options">
+                    <button class="quiz-btn" onclick="verificarResposta(false)">A) Deixar o solo totalmente descoberto exposto à chuva.</button>
+                    <button class="quiz-btn" onclick="verificarResposta(true)">B) Fazer o plantio direto sobre a palhada da colheita anterior.</button>
+                    <button class="quiz-btn" onclick="verificarResposta(false)">C) Retirar toda a vegetação nativa ao redor de rios.</button>
+                </div>
+
+                <div id="resultado-quiz"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Projeto Agrinho - Desenvolvido para a conscientização sobre Produção e Meio Ambiente.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
